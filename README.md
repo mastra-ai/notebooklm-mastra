@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project is no longer maintained. It uses a version of Next.js affected by a critical security vulnerability (CVE-2025-66478). Upgrade Next.js and your other dependencies before running or deploying it.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
